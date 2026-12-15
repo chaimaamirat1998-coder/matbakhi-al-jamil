@@ -1,12 +1,12 @@
 {
-  "name": "مطبخي الجميل",
-  "short_name": "مطبخي",
+  "name": "مطبخ شيماء الجميل 🍓",
+  "short_name": "مطبخ شيماء 🍓",
   "lang": "ar",
   "dir": "rtl",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#fff9fb",
-  "theme_color": "#f8e8ef",
+  "theme_color": "#f6e3eb",
   "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
 }

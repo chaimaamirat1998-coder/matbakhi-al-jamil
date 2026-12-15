@@ -1,55 +1,32 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f8e8ef">
-  <meta name="description" content="مطبخي الجميل - تنظيم وجباتك ووصفاتك وقائمة التسوق">
-  <title>مطبخي الجميل</title>
-  <link rel="manifest" href="manifest.json">
-  <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f8e8ef"><meta name="description" content="مطبخ شيماء الجميل - وصفات وتنظيم وجباتك وقائمة التسوق"><title>مطبخ شيماء الجميل 🍓</title>
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="topbar">
-    <div class="brand"><div class="brand-mark">✿</div><div><strong>مطبخي الجميل</strong><small>نكهات دافئة… وتنظيم أسهل</small></div></div>
-    <div class="date" id="today"></div>
-  </header>
-  <main class="container">
-    <section class="welcome">
-      <div><span class="eyebrow">أهلاً بكِ في مطبخك</span><h1>ماذا نُحضّر اليوم؟</h1><p>أفكار شهية ولمسات جميلة لكل وجبة.</p></div>
-      <div class="welcome-art" aria-hidden="true">🥐<span>♡</span></div>
-    </section>
-
-    <section class="section-head"><div><span class="eyebrow">اختاري وجبتك</span><h2>أقسام المطبخ</h2></div></section>
-    <section class="meal-grid" id="mealGrid">
-      <button class="meal-card pink" data-meal="فطور الصباح"><span class="meal-emoji">🥞</span><strong>فطور الصباح</strong><small>بداية لذيذة ليومك</small></button>
-      <button class="meal-card lilac" data-meal="الغداء"><span class="meal-emoji">🍲</span><strong>الغداء</strong><small>أطباق تجمع العائلة</small></button>
-      <button class="meal-card purple" data-meal="العشاء"><span class="meal-emoji">🥗</span><strong>العشاء</strong><small>أفكار خفيفة وشهية</small></button>
-      <button class="meal-card berry" data-meal="سهرة مع الزوج"><span class="meal-emoji">🍓</span><strong>سهرة مع الزوج</strong><small>لحظات بطعم جميل</small></button>
-      <button class="meal-card yellow" data-meal="تحلية العصر"><span class="meal-emoji">🧁</span><strong>تحلية العصر</strong><small>حلوى تبهج يومك</small></button>
-      <button class="meal-card mint" data-meal="وجبات الأطفال"><span class="meal-emoji">🍐</span><strong>وجبات الأطفال</strong><small>أفكار مناسبة للصغار</small></button>
-    </section>
-
-    <section class="panel">
-      <div class="section-head"><div><span class="eyebrow">تنظيم يومك</span><h2>خطة الوجبات</h2></div><span class="pill">اليوم</span></div>
-      <div class="plan-list" id="planList">
-        <div class="plan-row"><span class="plan-icon">🌸</span><div><b>فطور الصباح</b><small>اختاري وصفة للفطور</small></div><button class="add-plan" data-plan="فطور الصباح">＋</button></div>
-        <div class="plan-row"><span class="plan-icon">🍲</span><div><b>الغداء</b><small>اختاري وصفة للغداء</small></div><button class="add-plan" data-plan="الغداء">＋</button></div>
-        <div class="plan-row"><span class="plan-icon">🌙</span><div><b>العشاء</b><small>اختاري وصفة للعشاء</small></div><button class="add-plan" data-plan="العشاء">＋</button></div>
-      </div>
-    </section>
-
-    <section class="panel">
-      <div class="section-head"><div><span class="eyebrow">لا تنسي شيئاً</span><h2>قائمة التسوق</h2></div><span class="pill blue-pill" id="shoppingCount">0 عناصر</span></div>
-      <form id="shoppingForm" class="shopping-form"><input id="shoppingInput" type="text" placeholder="أضيفي منتجاً إلى القائمة…" required><button type="submit">إضافة</button></form>
-      <ul id="shoppingList" class="shopping-list"></ul>
-    </section>
-
-    <section class="panel note-panel"><span class="note-icon">💗</span><div><b>دفتر مطبخك يكبر معكِ</b><p>احفظي أفكاركِ ومشترياتكِ على هذا الهاتف. هذه نسخة أولية قابلة للتطوير.</p></div></section>
-  </main>
-  <nav class="bottom-nav"><a class="active" href="#top">⌂<small>الرئيسية</small></a><a href="#mealGrid">♡<small>الوجبات</small></a><a href="#planList">▦<small>الخطة</small></a><a href="#shoppingList">🛒<small>التسوق</small></a></nav>
-  <div class="toast" id="toast" role="status"></div>
-  <script src="app.js"></script>
-</body>
-</html>
+<header class="topbar"><div class="brand"><div class="brand-mark">🍓</div><div><strong>مطبخ شيماء الجميل 🍓</strong><small>نكهات دافئة… وتنظيم أسهل</small></div></div><div class="date" id="today"></div></header>
+<main class="container" id="top">
+<section class="welcome"><div><span class="eyebrow">أهلاً بكِ في مطبخك</span><h1>ماذا نُحضّر اليوم؟</h1><p>أفكار شهية ولمسات جميلة لكل وجبة.</p></div><div class="welcome-art" aria-hidden="true">🍓<span>♡</span></div></section>
+<section class="section-head"><div><span class="eyebrow">اختاري وجبتك</span><h2>أقسام المطبخ</h2></div></section>
+<section class="meal-grid" id="mealGrid">
+<button class="meal-card pink" data-meal="فطور الصباح"><span class="meal-emoji">🥞</span><strong>فطور الصباح</strong><small>بداية لذيذة ليومك</small></button>
+<button class="meal-card lilac" data-meal="الغداء"><span class="meal-emoji">🍲</span><strong>الغداء</strong><small>أطباق تجمع العائلة</small></button>
+<button class="meal-card purple" data-meal="العشاء"><span class="meal-emoji">🥗</span><strong>العشاء</strong><small>أفكار خفيفة وشهية</small></button>
+<button class="meal-card berry" data-meal="سهرة مع الزوج"><span class="meal-emoji">🍓</span><strong>سهرة مع الزوج</strong><small>لحظات بطعم جميل</small></button>
+<button class="meal-card yellow" data-meal="تحلية العصر"><span class="meal-emoji">🧁</span><strong>تحلية العصر</strong><small>حلوى تبهج يومك</small></button>
+<button class="meal-card mint" data-meal="وجبات الأطفال"><span class="meal-emoji">🍐</span><strong>وجبات الأطفال</strong><small>أفكار مناسبة للصغار</small></button>
+</section>
+<section class="panel recipes-panel" id="recipesSection"><div class="section-head"><div><span class="eyebrow">أفكار لذيذة في متناول يدك</span><h2 id="recipesTitle">مكتبة الوصفات</h2></div><button class="text-button" id="showAll">عرض الكل</button></div>
+<div class="search-row"><input id="recipeSearch" type="search" placeholder="ابحثي عن وصفة أو مكوّن…"><button id="favoritesOnly" class="filter-button">♡ المفضلة</button></div>
+<div class="category-chips" id="categoryChips"><button class="chip active" data-filter="الكل">الكل</button><button class="chip" data-filter="فطور الصباح">الفطور</button><button class="chip" data-filter="الغداء">الغداء</button><button class="chip" data-filter="العشاء">العشاء</button><button class="chip" data-filter="تحلية العصر">التحلية</button><button class="chip" data-filter="سهرة مع الزوج">السهرة</button><button class="chip" data-filter="وجبات الأطفال">الأطفال</button></div>
+<div class="recipe-grid" id="recipeGrid"></div><p class="empty-state" id="emptyState" hidden>لم نعثر على وصفات مطابقة. جرّبي كلمة أخرى.</p>
+</section>
+<section class="panel"><div class="section-head"><div><span class="eyebrow">تنظيم يومك</span><h2>خطة الوجبات</h2></div><span class="pill">اليوم</span></div><div class="plan-list" id="planList"><div class="plan-row"><span class="plan-icon">🌸</span><div><b>فطور الصباح</b><small>اختاري وصفة للفطور</small></div><button class="add-plan" data-plan="فطور الصباح">＋</button></div><div class="plan-row"><span class="plan-icon">🍲</span><div><b>الغداء</b><small>اختاري وصفة للغداء</small></div><button class="add-plan" data-plan="الغداء">＋</button></div><div class="plan-row"><span class="plan-icon">🌙</span><div><b>العشاء</b><small>اختاري وصفة للعشاء</small></div><button class="add-plan" data-plan="العشاء">＋</button></div></div></section>
+<section class="panel"><div class="section-head"><div><span class="eyebrow">لا تنسي شيئاً</span><h2>قائمة التسوق</h2></div><span class="pill blue-pill" id="shoppingCount">0 عناصر</span></div><form id="shoppingForm" class="shopping-form"><input id="shoppingInput" type="text" placeholder="أضيفي منتجاً إلى القائمة…" required><button type="submit">إضافة</button></form><ul id="shoppingList" class="shopping-list"></ul></section>
+<section class="panel note-panel"><span class="note-icon">💗</span><div><b>دفتر مطبخك يكبر معكِ</b><p>احفظي أفكاركِ ومشترياتكِ على هذا الهاتف. هذه نسخة أولية قابلة للتطوير.</p></div></section>
+</main>
+<nav class="bottom-nav"><a class="active" href="#top">⌂<small>الرئيسية</small></a><a href="#recipesSection">♡<small>الوصفات</small></a><a href="#planList">▦<small>الخطة</small></a><a href="#shoppingList">🛒<small>التسوق</small></a></nav>
+<div class="modal-backdrop" id="recipeModal" hidden><section class="recipe-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="close-modal" id="closeModal" aria-label="إغلاق">×</button><div class="modal-hero" id="modalEmoji">🥞</div><div class="modal-content"><span class="eyebrow" id="modalCategory"></span><h2 id="modalTitle"></h2><div class="recipe-meta" id="modalMeta"></div><p id="modalDescription"></p><div class="modal-columns"><div><h3>المكونات</h3><ul id="modalIngredients"></ul></div><div><h3>طريقة التحضير</h3><ol id="modalSteps"></ol></div></div><div class="modal-actions"><button id="addToPlan" class="primary-action">＋ أضيفيها إلى الخطة</button><button id="addIngredients" class="secondary-action">🛒 أضيفي المكونات للتسوق</button><button id="toggleFavorite" class="favorite-action">♡ المفضلة</button></div></div></section></div>
+<div class="toast" id="toast" role="status"></div><script src="app.js"></script>
+</body></html>
