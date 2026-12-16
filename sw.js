@@ -1,4 +1,4 @@
-const CACHE = "matbakhi-v7";
+const CACHE = "matbakhi-v8";
 const FILES = ["./", "./index.html", "./styles.css", "./app.js", "./manifest.json", "./icon.svg"];
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES)).then(() => self.skipWaiting()));
