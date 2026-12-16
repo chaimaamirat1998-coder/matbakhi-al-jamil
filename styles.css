@@ -19,3 +19,5 @@
 
 /* Lilac lunch identity */
 .recipe-card.lunch-recipe{border-color:#e5d7f6;box-shadow:0 5px 16px #75539a12}.lunch-recipe .recipe-art{background:linear-gradient(135deg,#f0e8fb,#faf4ff)}.lunch-recipe .recipe-card-body small{color:#8b70b4}.lunch-modal .modal-hero{background:linear-gradient(120deg,#eee5fa,#f8f0ff)}.lunch-modal .modal-content .eyebrow,.lunch-modal .modal-content h3{color:#896bb2}.lunch-modal .primary-action{background:#9272bd}.lunch-modal .favorite-action{background:#f0e8fa;color:#76559f}
+
+.dinner-subcategories{margin:12px 0 18px;padding:10px;background:#fff4f8;border:1px solid #f4d8e5;border-radius:16px}.dinner-subcategories[hidden]{display:none}.dinner-subcategories .chip{white-space:nowrap}
